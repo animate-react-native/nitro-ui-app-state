@@ -1,6 +1,6 @@
 {
   "name": "nitroui-app-state",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "AppState for NitroUI apps: whether the app is in front, and a call each time that changes.",
   "type": "module",
   "module": "src/index.ts",
