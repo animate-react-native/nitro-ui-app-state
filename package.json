@@ -1,5 +1,5 @@
 {
-  "name": "nitroui-app-state",
+  "name": "nitro-ui-app-state",
   "version": "0.1.1",
   "description": "AppState for NitroUI apps: whether the app is in front, and a call each time that changes.",
   "type": "module",
@@ -28,8 +28,8 @@
     "release": "release-it"
   },
   "keywords": [
-    "nitroui",
     "nitro-ui",
+    "nitroui",
     "react-nitro",
     "nitro",
     "appstate",
@@ -40,13 +40,13 @@
     "ios",
     "android"
   ],
-  "repository": "https://github.com/animate-react-native/nitroui-app-state",
+  "repository": "https://github.com/animate-react-native/nitro-ui-app-state",
   "author": "catalinmiron <hi@animatereactnative.com> (https://www.animatereactnative.com)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/animate-react-native/nitroui-app-state/issues"
+    "url": "https://github.com/animate-react-native/nitro-ui-app-state/issues"
   },
-  "homepage": "https://github.com/animate-react-native/nitroui-app-state#readme",
+  "homepage": "https://github.com/animate-react-native/nitro-ui-app-state#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
@@ -63,7 +63,7 @@
     "git": {
       "commitMessage": "chore: release ${version}",
       "tagName": "v${version}",
-      "tagAnnotation": "nitroui-app-state ${version}",
+      "tagAnnotation": "nitro-ui-app-state ${version}",
       "push": true
     },
     "npm": {

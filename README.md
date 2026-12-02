@@ -1,9 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/animate-react-native/nitroui-app-state/main/docs/banner-dark.png">
-  <img alt="nitroui-app-state" src="https://raw.githubusercontent.com/animate-react-native/nitroui-app-state/main/docs/banner.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/animate-react-native/nitro-ui-app-state/main/docs/banner-dark.png">
+  <img alt="nitro-ui-app-state" src="https://raw.githubusercontent.com/animate-react-native/nitro-ui-app-state/main/docs/banner.png">
 </picture>
 
-# nitroui-app-state
+# nitro-ui-app-state
 
 `AppState` for [NitroUI](https://github.com/margelo/nitro-ui) apps: whether the app is in
 front, and a call each time that changes. It has React Native's shape, so code written for
@@ -15,7 +15,7 @@ and Android.
 ## Install
 
 ```sh
-bun add nitroui-app-state
+bun add nitro-ui-app-state
 ```
 
 `bun install` runs `react-nitro prepare`, which finds the module by its `nitro.json`,
@@ -25,7 +25,7 @@ hand. Then build the app again (`bun run ios`, `bun run android`).
 ## Use it
 
 ```ts
-import { AppState } from 'nitroui-app-state'
+import { AppState } from 'nitro-ui-app-state'
 
 AppState.currentState // 'active' | 'inactive' | 'background'
 
@@ -38,7 +38,7 @@ subscription.remove()
 In a component:
 
 ```tsx
-import { useAppState } from 'nitroui-app-state'
+import { useAppState } from 'nitro-ui-app-state'
 
 function Player() {
   const state = useAppState() // re-renders when it changes
